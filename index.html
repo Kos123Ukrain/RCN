@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Робоча форма</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f4f6;
+      margin: 0;
+      padding: 40px 20px;
+    }
+
+    .box {
+      max-width: 480px;
+      margin: 0 auto;
+      background: white;
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      margin-top: 0;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    label {
+      font-weight: 600;
+    }
+
+    input, select, textarea, button {
+      padding: 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+
+    button {
+      cursor: pointer;
+      background: #2563eb;
+      color: white;
+      border: none;
+    }
+
+    button[type="reset"] {
+      background: #6b7280;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Форма реєстрації</h1>
+    <form action="#" method="post">
+      <label for="name">Ім'я:</label>
+      <input type="text" id="name" name="name" placeholder="Введіть ім'я" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+
+      <label for="password">Пароль:</label>
+      <input type="password" id="password" name="password" minlength="6" required>
+
+      <label for="phone">Телефон:</label>
+      <input type="tel" id="phone" name="phone" placeholder="+38 099 123 45 67">
+
+      <label for="gender">Стать:</label>
+      <select id="gender" name="gender">
+        <option value="">Оберіть стать</option>
+        <option value="male">Чоловіча</option>
+        <option value="female">Жіноча</option>
+        <option value="other">Інше</option>
+      </select>
+
+      <label for="message">Коментар:</label>
+      <textarea id="message" name="message" rows="4" placeholder="Ваш коментар"></textarea>
+
+      <label>
+        <input type="checkbox" name="agree" required>
+        Я згоден з умовами
+      </label>
+
+      <div>
+        <button type="submit">Надіслати</button>
+        <button type="reset">Очистити</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
